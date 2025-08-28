@@ -37,6 +37,3 @@ Tips Applied
 Author
 Geoffrey Ndungi Kimani
 
----
-
-Do you want me to also **draft the actual `enhanced-form.html` file** for you, with lists, a table, media, and a validated form, so that this README matches perfectly with your 
